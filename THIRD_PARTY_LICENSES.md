@@ -45,6 +45,7 @@
 | File | Upstream Model / Pack | License |
 |---|---|---|
 | `models/bg_remove.onnx` | `u2netp.onnx` (`xuebinqin/U-2-Net`, via `danielgatis/rembg` releases) | **Apache-2.0** |
+| `models/layer_split.onnx` | `isnet-general-use.onnx` (`xuebinqin/DIS`, via `danielgatis/rembg` releases) | **Apache-2.0** |
 | `models/upscale.onnx` | `real_esrgan_x2.onnx` (`SceneWorks/real-esrgan-onnx` / `xinntao/Real-ESRGAN`) | **BSD-3-Clause** |
 | `models/object_erase.onnx` | `lama_fp32.onnx` (`Carve/LaMa-ONNX` / `advimman/lama`) | **Apache-2.0** |
 | `models/txt2img/{unet.onnx,vae_decoder.onnx,text_encoder.onnx,vocab.json,merges.txt}` | `danyalmalik/sdxs-512-dreamshaper-ONNX-WebGPU` (`IDKiro/sdxs-512-dreamshaper` + `madebyollin/taesd`) | **CreativeML OpenRAIL++-M** (`models/txt2img/LICENSE.md`) |
